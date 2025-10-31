@@ -1,10 +1,10 @@
 // Product Data
 const products = [
   {
-    name: "Product 1",
-    price: "₱500",
+    name: "SOARFIY 4800W",
+    price: "₱2,299",
     img: "images/product1.jpg",
-    link: "https://shopee.ph/product1?linkId=19902295"
+    link: "https://shopee.ph/SOARFIY-4800W-Water-Jet-High-Pressure-Washer-Portable-Car-Cleaner-Spray-Gun-220V-i.1058886993.28773345684?extraParams=%7B%22display_model_id%22%3A257456258426%7D"
   },
   {
     name: "Product 2",
@@ -44,3 +44,4 @@ products.forEach((product, index) => {
   `;
   productGrid.appendChild(card);
 });
+
